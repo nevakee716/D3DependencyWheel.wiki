@@ -1,6 +1,6 @@
 | **Name** | **D3DependencyWheel** | **Version** |
 | --- | --- | --- |
-| **Updated by** | Luting Hong |  1.x |
+| **Updated by** | Luting Hong |  2.x |
 
 
 ## Description 
@@ -36,3 +36,4 @@ We want to display the Dependency Wheel between :
 The layout configure like this : 
 <img src="https://raw.githubusercontent.com/nevakee716/D3DependencyWheel/master/screen/2.png" alt="Drawing" style="width: 95%;"/>
 
+You can click on name to access the object page
